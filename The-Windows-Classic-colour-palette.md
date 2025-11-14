@@ -48,3 +48,5 @@ Entry in SysMetrics -> Name in Windows XP
 - btnhighlight -> (not shown) the lighter shade of 3D Objects
 - infobk -> ToolTip
 - infotext -> ToolTip (text colour)
+- ? -> Active Window Border
+- ? -> Inactive Window Border
