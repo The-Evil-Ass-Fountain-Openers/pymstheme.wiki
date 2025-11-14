@@ -9,7 +9,7 @@ tbd
 
 # Scaling method for textures in msstyles?
 
-Nearest neighbour. Everything in Windows Basic is nearest neighbour scaled.
+Nearest neighbour. Everything in Windows XP/Basic is nearest neighbour scaled.
 
 It isn't until Windows Vista's DWM that bicubic starts getting used, but even then it is relegated only to DWM's window decorations (presumably because DirectX uses bicubic instead of nearest neighbour for texture scaling?)
 
