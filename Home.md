@@ -24,7 +24,7 @@ Usage: LEFT(px) RIGHT(px) TOP(px) BOTTOM(px)
 
 There is one legal case where the top+bottom is greater than the control's physical height, but not the texture's height, or left+right is greater than the control's physical width.
 
-If this happens, Windows will simply crop the slices and lower the margins in a consistent pattern as recorded below with image height and top & bottom size margins:
+If this happens, Windows will simply scale down a slice, using nearest neighbour scaling, and lower its margin in a consistent pattern as recorded below with image height and top & bottom size margins:
 
 ### Top margin is smaller than bottom margin
 
