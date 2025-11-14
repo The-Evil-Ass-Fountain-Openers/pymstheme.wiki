@@ -2,6 +2,10 @@
 
 tbd
 
+# Titlebar height
+
+tbd
+
 # Windows Classic and msstyles titlebars
 
 tbd
