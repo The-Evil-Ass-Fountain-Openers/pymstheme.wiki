@@ -2,6 +2,9 @@ Welcome to the Wiki, where I document my various discoveries about the Windows X
 
 Check the navigation to the right for various parts of the msstyles, but first read the following to get started:
 
+# A note on parsing INIs
+
+As stated [by Microsoft themselves](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/general-syntax-rules-for-inf-files#-case-sensitivity), the headers and `...=` parts of INIs are case **insensitive** - therefore, this guide will refer to them usually in lowercase.
 
 # Getting data from the msstyles
 
