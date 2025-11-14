@@ -7,7 +7,7 @@ Check the navigation to the right for various parts of the msstyles, but first r
 
 tbd
 
-# Sizemargins
+# sizemargins
 
 If you're familiar with **9-slicing**, this value is for you - Size Margins are the sizes, in pixels, whom to chop the control's background image texture at.
 
