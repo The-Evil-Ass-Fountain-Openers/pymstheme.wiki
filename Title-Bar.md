@@ -13,3 +13,7 @@ tbd
 # captionmargins
 
 tbd
+
+# Text centering
+
+tbd
