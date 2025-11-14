@@ -27,19 +27,24 @@ Entry in SysMetrics -> Name in Windows XP
 - light3d -> (not shown) The light shade between btnhighlight and 3D Objects
 - dkshadow3d -> (not shown) The border around all 3D Objects
 - window -> Window
+- windowtext -> Window (text colour)
 - menubar -> (not shown) the background colour of menubars
 - menu -> Menu
+- menutext -> Menu (text colour)
 - background -> Desktop
 - btnface -> 3D Objects
+- btntext -> 3D Objects (text colour)
 - highlight -> Selected Items
+- highlighttext -> Selected Items (text colour)
 - activecaption -> Active Title Bar
 - captiontext -> Active Title Bar (text colour)
 - inactivecaption -> Inactive Title Bar
 - inactivecaptiontext -> Inactive Title Bar (text colour)
 - gradientactivecaption -> Active Title Bar (colour 2)
 - gradientinactivecaption -> Inactive Title Bar (colour 2)
-- highlighttext -> Selected Items (text colour)
 - menuhilight -> (not shown) Background colour of a selected menu item in a flat menu bar (not to be confused with border colour)
 - btnshadow -> (not shown) the dark shade of 3D Objects, and the disabled text colour
 - graytext -> (not shown) (unused?) Disabled Item
 - btnhighlight -> (not shown) the lighter shade of 3D Objects
+- infobk -> ToolTip
+- infotext -> ToolTip (text colour)
