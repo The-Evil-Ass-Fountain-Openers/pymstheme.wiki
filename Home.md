@@ -30,11 +30,11 @@ If this happens, Windows will simply crop the slices and lower the margins in a 
 
 The margins are 9 (top), 17 (bottom) in this example (therefore, 26px tall before cropping begins):
 
-25px tall: 8, 17 (-1, 0)
-24px tall: 7, 17 (-1, 0)
-23px tall: 7, 16 (0, -1)
-22px tall: 6, 16 (-1, 0)
-21px tall: 6, 15 (0, -1)...
+- 25px tall: 8, 17 (-1, 0)
+- 24px tall: 7, 17 (-1, 0)
+- 23px tall: 7, 16 (0, -1)
+- 22px tall: 6, 16 (-1, 0)
+- 21px tall: 6, 15 (0, -1)...
 
 tl;dr: Initially take away 1px from top margin, then start looping between taking away 1px from top margin then bottom margin (first taking away 1px from top margin).
 
@@ -42,11 +42,11 @@ tl;dr: Initially take away 1px from top margin, then start looping between takin
 
 The margins are 17 (top), 9 (bottom) in this example (26px tall before cropping begins):
 
-25px tall: 17, 8 (0, -1)
-24px tall: 16, 8 (-1, 0)
-23px tall: 16, 7 (0, -1)
-22px tall: 15, 7 (-1, 0)
-21px tall: 15, 6 (0, -1)...
+- 25px tall: 17, 8 (0, -1)
+- 24px tall: 16, 8 (-1, 0)
+- 23px tall: 16, 7 (0, -1)
+- 22px tall: 15, 7 (-1, 0)
+- 21px tall: 15, 6 (0, -1)...
 
 tl;dr: Initially take away 1px from bottom margin, then start looping between taking away 1px from top margin then bottom margin (first taking away 1px from bottom margin).
 
