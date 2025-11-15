@@ -38,7 +38,7 @@ It can be assumed that this feature was scrapped due to issues that would be enc
 
 **Offset** was an X, Y value that should've be used alongside OffsetType. When in use, the button's position would be calculated as the X and Y of the point picked by OffsetType - the absolute top left of the titlebar/FrameCaption if TopLeft, or the absolute top right if TopRight, for example - plus the X and Y values of Offset respectively.
 
-_For example, the Help button with TopLeft and 10, 5 would appear 10 pixels left of and 5 pixels down of the top-left of the titlebar, but TopRight and -10, 5 would reduce the X value making it appear 10 pixels left of and 5 pixels down of the top-right of the titlebar._
+_For example, the Help button with `TopLeft` and `10, 5` would appear 10 pixels left of and 5 pixels down of the top-left of the titlebar, but `TopRight` and `-10, 5` would reduce the X value making it appear 10 pixels left of and 5 pixels down of the top-right of the titlebar._
 
 > [!NOTE]
 > At least in Build 2419, Restore's values are ignored in favour of Maximise's.
