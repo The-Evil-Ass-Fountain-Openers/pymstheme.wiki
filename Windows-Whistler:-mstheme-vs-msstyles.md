@@ -41,6 +41,3 @@ Offset is an X, Y value that should be used alongside OffsetType. When in use, t
 With this power, you could make monstrosities like this in Build 2419, as an example:
 
 <img width="1280" height="768" alt="image" src="https://github.com/user-attachments/assets/8a1bf8e2-4d24-41cd-9e02-ca5e0f51af26" />
-
-
-With all titlebuttons 
