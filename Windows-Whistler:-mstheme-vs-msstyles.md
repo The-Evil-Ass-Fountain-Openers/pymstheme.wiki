@@ -37,6 +37,6 @@ With this power, you could make monstrosities like this in Build 2419, as an exa
 > [!TIP]
 > Watercolor is a notable user of this feature - in Watercolor, the offsets are used to visually glue maximise and minimise together, just like in Windows Classic.
 > 
-> <img width="694" height="370" alt="image" src="https://github.com/user-attachments/assets/6568d898-e350-4ff1-ba39-fb1000144e08" />
+> <img width="347" height="185" alt="a" src="https://github.com/user-attachments/assets/b6022669-7a1e-4144-943e-181310c4d8a2" />
 >
 > Good luck unseeing Watercolor ports inaccurately position the minimise button!
