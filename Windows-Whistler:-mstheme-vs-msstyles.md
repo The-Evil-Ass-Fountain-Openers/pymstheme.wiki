@@ -20,7 +20,7 @@ Ultimately, later on - presumably when Advanced was made available even when usi
 
 **OffsetType** was a string value that accepted `TopLeft`, `TopRight`, and potentially `BottomLeft`, `BottomRight`, etc. as options although only the first 2 were tested.
 
-It can be assumed that this feature was scrapped due to issues that would be encountered having it exist in tandem with freely resizable titlebar buttons being made intentional in later builds - Advanced (Classic Editing) was originally going to be blocked when using visual styles) - although this is just a hunch.
+It can be assumed that this feature was scrapped due to issues that would be encountered having it exist in tandem with freely resizable titlebar buttons being made intentional in later builds - Advanced (Classic Editing) was originally going to be blocked when using visual styles - although this is just a hunch.
 
 **Offset** was an X, Y value that should've be used alongside OffsetType. When in use, the button's position would be calculated as the X and Y of the point picked by OffsetType - the absolute top left of the titlebar/FrameCaption if TopLeft, or the absolute top right if TopRight, for example - plus the X and Y values of Offset respectively.
 
