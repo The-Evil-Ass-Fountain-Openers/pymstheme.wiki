@@ -6,22 +6,6 @@ mstheme is the original filename for msstyles, back when Luna was... Beta 1 Luna
 
 Besides this, it has various interesting differences inside of its file format:
 
-# Maximise and minimise
-
-If you do not already know, in Windows Classic minimise and maximise are glued together, leaving no gap. To this, the same was originally true in Visual Styles, during Watercolor-era Whistler, until the introduction of Luna ceased the ability to conjoin those titlebuttons in visual styles whatsoever.
-
-### Before
-
-<img width="694" height="370" alt="image" src="https://github.com/user-attachments/assets/6568d898-e350-4ff1-ba39-fb1000144e08" />
-
-### After (Watercolor port for RTM by ebhefgy)
-
-<img width="341" height="179" alt="Screenshot_20251114_235922" src="https://github.com/user-attachments/assets/33874097-9ffb-4f54-8bdf-2d885a5f0b0e" />
-
-This ability may have been related to the unused offset values, but I have not yet checked Whistler to find out.
-
-
-# 2419 Luna VS msstyles
 
 ## Titlebar buttons and glyphs
 
@@ -46,3 +30,11 @@ _For example, the Help button with `TopLeft` and `10, 5` would appear 10 pixels 
 With this power, you could make monstrosities like this in Build 2419, as an example:
 
 <img width="1280" height="768" alt="image" src="https://github.com/user-attachments/assets/8a1bf8e2-4d24-41cd-9e02-ca5e0f51af26" />
+
+
+> [!TIP]
+> Watercolor is a notable user of this feature - in Watercolor, the offsets are used to visually glue maximise and minimise together, just like in Windows Classic.
+> 
+> <img width="694" height="370" alt="image" src="https://github.com/user-attachments/assets/6568d898-e350-4ff1-ba39-fb1000144e08" />
+>
+> Good luck unseeing Watercolor ports inaccurately position the minimise button!
