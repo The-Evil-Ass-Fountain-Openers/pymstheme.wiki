@@ -9,7 +9,9 @@ Besides this, it has various interesting differences inside of its file format:
 
 ## Titlebar buttons and glyphs
 
-In 2419, the titlebuttons have their glyphs embedded directly into the button textures (probably because Advanced was disabled when using a visual style).
+In 2419, the titlebuttons have their glyphs embedded directly into the button textures.
+
+Ultimately, later on - presumably when Advanced was made available even when using visual styles - they split the glyphs into their own BITMAPs, allowing glyph size variations to be made and the caption buttons to respect the size in Windows Classic (prior to this, the size of the visual style's titlebar buttons would never change).
 
 
 # Scrapped options
