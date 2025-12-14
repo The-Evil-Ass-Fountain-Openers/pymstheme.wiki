@@ -22,7 +22,7 @@ Ultimately, later on - presumably when Advanced was made available even when usi
 
 It can be assumed that this feature was scrapped due to issues that would be encountered having it exist in tandem with freely resizable titlebar buttons being made intentional in later builds - Advanced (Classic Editing) was originally going to be blocked when using visual styles - although this is just a hunch.
 
-**Offset** was an X, Y value that should've been used alongside OffsetType. When in use, the button's position would be calculated as the X and Y of the point picked by OffsetType - the absolute top left of the titlebar/FrameCaption if TopLeft, or the absolute top right if TopRight, for example - plus the X and Y values of Offset respectively.
+**Offset** was an X, Y value that should've been used alongside OffsetType. When in use, the button's position would be calculated as the X and Y of the point picked by OffsetType minus the absolute top left of the titlebar/FrameCaption if TopLeft, or the absolute top right if TopRight, for example - plus the X and Y values of Offset respectively.
 
 _For example, the Help button with `TopLeft` and `10, 5` would appear 10 pixels left of and 5 pixels down of the top-left of the titlebar, but `TopRight` and `-10, 5` would reduce the X value making it appear 10 pixels left of and 5 pixels down of the top-right of the titlebar._
 
