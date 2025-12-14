@@ -12,7 +12,7 @@ tbd
 
 # Button width
 
-The width of the button is calculated using the button texture's width relative to the Windows Classic Caption Button Height. Therefore, if we assume that:
+The width of the button is calculated using the button texture's width and height values, before then being calculated against the Windows Classic Caption Button Height. Therefore, if we assume that:
 
 X = the button texture's width
 Y = the button texture's height
