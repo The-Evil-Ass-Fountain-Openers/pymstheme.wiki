@@ -24,7 +24,7 @@ tbd
 
 # Text centering
 
-Text centering is managed by `ContentAlignment` in `Window.Caption`. Currently, known valid values are:
+Text centering is managed by `ContentAlignment` in `[Window.Caption]`. Currently, known valid values are:
 
 - `Left`: Fallback value, aligns titlebar text to the left
 - `Center`: Aligns titlebar text to the center of the titlebar (used by Plex in early Longhorn builds)
