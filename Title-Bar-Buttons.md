@@ -14,9 +14,9 @@ tbd
 
 The width of the button is calculated using the button texture's width and height values, before then being calculated against the Windows Classic Caption Button Height. Therefore, if we assume that:
 
-X = the button texture's width
-Y = the button texture's height
-Z = the button height ("Caption Buttons" - 4)
+- X = the button texture's width
+- Y = the button texture's height
+- Z = the button height ("Caption Buttons" - 4)
 
 The button width is: `( X / Y ) * Z`, then round to nearest integer / full number.
 
