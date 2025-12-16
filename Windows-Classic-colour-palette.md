@@ -8,7 +8,7 @@ Therefore, this page guides you through the specifics of the Windows Classic col
 
 Despite the true fallback colour palette in Windows traditionally being Windows (9x) Classic, Windows XP msstyles instead opt to fill in values for missing colour entries using Windows Classic from Windows 2000.
 
-<img width="392" height="417" alt="Screenshot_20251114_175149" src="https://github.com/user-attachments/assets/2389f3c1-8cbd-4f28-99e1-f9ed8e9d58df" />
+<img width="404" height="448" alt="Screenshot_20251216_232814" src="https://github.com/user-attachments/assets/13f705f9-43c6-4ed6-89a1-3f89ded494b6" />
 
 Keep in mind below that if an msstyles is missing any values mentioned, it will use the respective colour from this Classic scheme.
 
