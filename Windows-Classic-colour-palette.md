@@ -4,17 +4,15 @@ Therefore, this page guides you through the specifics of the Windows Classic col
 
 **This does not guide you through the msstyles-exclusive colour palette extensions, only the Classic palette you can configure via Advanced in Display Properties -> Appearance in Windows XP.**
 
-# The fallback colour palette: Windows (9x) Classic
+# The fallback colour palette: Windows Standard
 
-You have probably figured this out if you've ever CTRL+ALT+DEL'd early into the first login of a new user in Windows XP, but the initial theme is Windows Classic from Windows 98, notably available in Display Properties as the Windows Classic variant "Windows Classic". Alternatively, you've probably deleted `HKEY_CURRENT_USER\Control Panel\Colors` then logged out and in again, realising this fact.
+Despite the true fallback colour palette in Windows traditionally being Windows (9x) Classic, Windows XP msstyles instead opt to fill in values for missing colour entries using Windows Classic from Windows 2000.
 
 <img width="392" height="417" alt="Screenshot_20251114_175149" src="https://github.com/user-attachments/assets/2389f3c1-8cbd-4f28-99e1-f9ed8e9d58df" />
 
-Now, would you be surprised to find out this exact colour palette is the fallback colour palette whenever an msstyles is missing entries in its own Classic colour palette? Because it is.
-
 Keep in mind below that if an msstyles is missing any values mentioned, it will use the respective colour from this Classic scheme.
 
-If you want an easy way to see the exact RGB values of the fallback Windows 9x Classic palette, just apply it, then in Registry Editor go to `HKEY_CURRENT_USER\Control Panel\Colors`.
+If you want an easy way to see the exact RGB values of the Windows Classic palette, just apply it, then in Registry Editor go to `HKEY_CURRENT_USER\Control Panel\Colors`.
 
 # Finding the colour palette
 
