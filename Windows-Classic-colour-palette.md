@@ -46,5 +46,5 @@ Entry in SysMetrics -> Name in Windows XP
 - btnhighlight -> (not shown) the lighter shade of 3D Objects
 - infobk -> ToolTip
 - infotext -> ToolTip (text colour)
-- activeborder [?](https://github.com/The-Evil-Ass-Fountain-Openers/pymstheme/issues/2) -> Active Window Border
-- inactiveborder [?](https://github.com/The-Evil-Ass-Fountain-Openers/pymstheme/issues/2) -> Inactive Window Border
+- activeborder -> Active Window Border
+- inactiveborder -> Inactive Window Border
